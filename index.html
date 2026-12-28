@@ -125,6 +125,17 @@ footer .links a:hover { text-decoration: underline }
   footer .links { flex-direction: column; align-items: start }
   footer .links a { margin: 0; padding: 0 }
 }
+
+article { min-width:0 }
+.project-image { position:relative; margin:-25px -25px 20px; padding:15px 18px; border:0; border-bottom:1px solid var(--rule); border-radius:12px 12px 0 0; cursor:zoom-in; height:200px }
+.project-image img, #viewer img { width:100%; height:100%; object-fit:contain; aspect-ratio:auto; border-radius:0 }
+.project-image svg { position:absolute; right:6px; bottom:6px; background:white; box-shadow:0 1px 6px #152c5020; border:1px solid var(--rule); padding:4px; width:25px; height:25px; border-radius:50% }
+.project-image:hover svg, .project-image:focus-visible svg { background:var(--blue); color:white }
+#viewer { margin:auto; padding:16px; width:min(94vw,1250px); border:none; border-radius:14px }
+#viewer::backdrop { background:#091c38b8 }
+#viewer form { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:12px }
+#viewer img { height:auto; max-height:72vh }
+@media(max-width:400px){article h3 {font-size:22px;overflow-wrap:anywhere}}
 </style>
   
 </head>
@@ -183,6 +194,8 @@ footer .links a:hover { text-decoration: underline }
         <p class="place">Zagazig University, Egypt</p>
         <p class="role">Adjunct Professor</p>
         <p class="place">Université du Québec en Outaouais (UQO), Canada</p>
+        <p class="role">CEO and Founder</p>
+        <p class="place">AIAXE Software, Montréal, Canada</p>
         <div class="links"><a href="https://github.com/HamzaAILab/"><svg aria-hidden="true" width="19" height="19"><use href="#git"/></svg>GitHub</a>
         <a href="https://scholar.google.ca/citations?hl=en&amp;user=b8437aIAAAAJ&amp;view_op=list_works&amp;sortby=pubdate"><svg aria-hidden="true" width="19" height="19"><use href="#cap"/></svg>Google Scholar</a>
         <a href="mailto:mohamed.ibrahim@polymtl.ca"><svg aria-hidden="true" width="19" height="19"><use href="#mail"/></svg>Email</a></div>
@@ -200,6 +213,10 @@ footer .links a:hover { text-decoration: underline }
       <!-- Add a project by copying one article. Edit its tools, title, description and both URLs. -->
       <div class="cards">
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Concept Lattice Convolutional Network" aria-haspopup="dialog">
+            <img src="assets/projects/lcn.png" alt="Lattice convolution and classification pipeline">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python · TensorFlow</small>
           <h3>Concept Lattice Convolutional Network</h3>
           <p>LCN learns which groups of objects and shared attributes are likely to be interesting, reducing the need to calculate stability for every group.</p>
@@ -209,6 +226,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Lyme Disease Tweet Prediction" aria-haspopup="dialog">
+            <img src="assets/projects/lyme.png" alt="Transformer-based tweet classification workflow">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>Lyme Disease Tweet Prediction</h3>
           <p>Can emoji descriptions help a language model distinguish possible self-reports of Lyme disease from news and prevention advice? This project tests that question using tweets.</p>
@@ -218,6 +239,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for MEGA Clustering" aria-haspopup="dialog">
+            <img src="assets/projects/mega.png" alt="Expanded factor graph for MEGA clustering, Figure 3">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>MEGA Clustering</h3>
           <p>MEGA groups similar observations around representative examples. It uses message passing to choose those examples and assign observations to them.</p>
@@ -227,6 +252,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Interestingness Propagation" aria-haspopup="dialog">
+            <img src="assets/projects/interestingness-propagation.png" alt="Figure 1. Interestingness propagation on the Mushroom dataset">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>Interestingness Propagation</h3>
           <p>Starting with a few labeled concepts, the algorithm passes information between related concepts to identify other patterns worth investigating.</p>
@@ -236,6 +265,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Predicting Antidepressant Treatment Response" aria-haspopup="dialog">
+            <img src="assets/projects/eeg.png" alt="Illustration of an EEG electrode cap and simulated brainwave traces">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>Predicting Antidepressant Treatment Response</h3>
           <p>This project explores how well brain activity recorded by EEG and clinical observations can predict response to antidepressant treatment.</p>
@@ -245,6 +278,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for CrossFace Centrality" aria-haspopup="dialog">
+            <img src="assets/projects/crossface.png" alt="Concept lattice and corresponding network">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>CrossFace Centrality</h3>
           <p>CrossFace ranks nodes by examining how they participate in overlapping groups. It helps identify people or other nodes that connect different parts of a network.</p>
@@ -254,6 +291,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Conceptual Relevance Index" aria-haspopup="dialog">
+            <img src="assets/projects/conceptual-relevance.png" alt="Figure 1. The Movies formal context on the left and its corresponding concept lattice on the right">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>Conceptual Relevance Index</h3>
           <p>Which attributes define a group? This index examines how removing attributes changes group membership and which small sets of attributes recover the full concept.</p>
@@ -263,6 +304,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for COIN" aria-haspopup="dialog">
+            <img src="assets/projects/coin.png" alt="Figure 3. How the COIN algorithm works on the toy social network">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>COIN</h3>
           <p>COIN finds local communities in social networks by identifying stable groups and joining overlapping cliques.</p>
@@ -272,6 +317,10 @@ footer .links a:hover { text-decoration: underline }
           </div>
         </article>
         <article>
+          <button class="project-image" type="button" aria-label="Enlarge figure for Preference Relaxation" aria-haspopup="dialog">
+            <img src="assets/projects/preference-relaxation.png" alt="Belief propagation and preference relaxation steps">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+          </button>
           <small>Python</small>
           <h3>Preference Relaxation</h3>
           <p>The algorithm first reasons with mandatory rules alone. It then brings back weighted preferences to solve a smaller inference problem in a Markov logic network.</p>
@@ -392,5 +441,20 @@ function highlight() {
 window.addEventListener('scroll', highlight, { passive: true });
 window.addEventListener('resize', highlight);
 highlight();
-</script></body>
+</script><dialog id="viewer" aria-labelledby="figure-title">
+<form method="dialog"><h3 id="figure-title"></h3><button autofocus>Close</button></form>
+<img alt="">
+</dialog>
+<script>
+const viewer = document.getElementById('viewer');
+document.querySelectorAll('.project-image').forEach(btn=>btn.addEventListener('click',()=>{
+  const source=btn.querySelector('img'), figure=viewer.querySelector('img');
+  figure.src=source.src;
+  figure.alt=source.alt;
+  viewer.querySelector('h3').textContent=btn.closest('article').querySelector('h3').textContent;
+  viewer.showModal();
+}));
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+</script>
+</body>
 </html>
