@@ -36,7 +36,8 @@ header { position: sticky; top: 0; background: white; border-bottom: 1px solid v
 .bar { justify-content: space-between; min-height: 76px }
 .brand { gap: 9px; font: 800 26px/1 Arial, sans-serif; letter-spacing: -1px; white-space: nowrap; color: #182944 }
 .brand:hover { text-decoration: none }
-@media (min-width: 1001px) and (max-width: 1120px) {
+@media(max-width: 360px) { .brand { font-size: 21px; gap: 6px } .brand svg { width: 40px } }
+@media (min-width: 1081px) and (max-width: 1200px) {
   .bar nav { gap: 13px }
   .bar nav a { font-size: 14px }
 }
@@ -95,7 +96,7 @@ footer .links a:hover { text-decoration: underline }
   .cards { grid-template-columns: repeat(2,1fr) }
   .timeline li { grid-template-columns: 1fr; gap: 4px }
 }
-@media(max-width: 1000px) {
+@media(max-width: 1080px) {
   .bar { min-height: 65px; flex-wrap: wrap }
   nav { width: 100%; display: grid; grid-template-columns: repeat(2,1fr); gap: 0 20px; max-height: 65vh; overflow: auto }
   nav a { padding: 10px 0 }
@@ -153,7 +154,7 @@ article { min-width:0 }
   </svg>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#about" aria-label="Hamza AI, Dr. Mohamed Hamza Ibrahim, home">
+      <a class="brand" href="#about" aria-label="Hamza AI Lab, Dr. Mohamed Hamza Ibrahim, home">
         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="44" viewBox="0 0 100 88" aria-hidden="true">
           <defs><linearGradient id="hamzaBlue" gradientUnits="userSpaceOnUse" x1="6" y1="53" x2="94" y2="35">
             <stop stop-color="#1245d9"/><stop offset=".52" stop-color="#078bec"/><stop offset="1" stop-color="#00cbe4"/>
@@ -169,7 +170,7 @@ article { min-width:0 }
             <circle cx="6" cy="44" r="5.4"/><circle cx="94" cy="44" r="5.4"/>
           </g>
         </svg>
-        <span>Hamza <span style="color:#009fcc">AI</span></span>
+        <span>Hamza <span style="color:#009fcc">AI</span> Lab</span>
       </a>
       <button hidden aria-controls="nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
       <nav id="nav" aria-label="Main navigation">
@@ -398,7 +399,7 @@ article { min-width:0 }
 const nav = document.querySelector('nav');
 const links = [...nav.querySelectorAll('a')];
 const sections = links.map(link => document.querySelector(link.hash));
-const mobile = matchMedia('(max-width: 1000px)');
+const mobile = matchMedia('(max-width: 1080px)');
 
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
