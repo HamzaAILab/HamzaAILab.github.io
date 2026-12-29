@@ -36,7 +36,7 @@ header { position: sticky; top: 0; background: white; border-bottom: 1px solid v
 .bar { justify-content: space-between; min-height: 76px }
 .brand { gap: 9px; font: 800 26px/1 Arial, sans-serif; letter-spacing: -1px; white-space: nowrap; color: #182944 }
 .brand:hover { text-decoration: none }
-@media (min-width: 901px) and (max-width: 1020px) {
+@media (min-width: 1001px) and (max-width: 1120px) {
   .bar nav { gap: 13px }
   .bar nav a { font-size: 14px }
 }
@@ -95,10 +95,12 @@ footer .links a:hover { text-decoration: underline }
   .cards { grid-template-columns: repeat(2,1fr) }
   .timeline li { grid-template-columns: 1fr; gap: 4px }
 }
-@media(max-width: 900px) {
+@media(max-width: 1000px) {
   .bar { min-height: 65px; flex-wrap: wrap }
   nav { width: 100%; display: grid; grid-template-columns: repeat(2,1fr); gap: 0 20px; max-height: 65vh; overflow: auto }
   nav a { padding: 10px 0 }
+}
+@media(max-width: 900px) {
   #about { grid-template-columns: 28% 1fr; align-items: start; padding: 52px 0 }
   .portrait { margin-top: 30px }
   .split { grid-template-columns: 1fr; gap: 26px }
@@ -173,7 +175,7 @@ article { min-width:0 }
       <nav id="nav" aria-label="Main navigation">
         <a href="#about">About me</a>
         <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Selected Research Projects</a>
         <a href="#publications">Publications</a>
         <a href="#supervision">Supervision</a>
         <a href="#teaching">Selected Teaching</a>
@@ -209,7 +211,7 @@ article { min-width:0 }
       <div class="degree"><svg aria-hidden="true" width="19" height="19"><use href="#cap"/></svg><div><h3>PhD in Computer Engineering</h3>Polytechnique Montréal, University of Montreal, Canada</div></div>
     </section>
     <section id="projects">
-      <h2>Projects</h2>
+      <h2>Selected Research Projects</h2>
       <!-- Add a project by copying one article. Edit its tools, title, description and both URLs. -->
       <div class="cards">
         <article>
@@ -396,7 +398,7 @@ article { min-width:0 }
 const nav = document.querySelector('nav');
 const links = [...nav.querySelectorAll('a')];
 const sections = links.map(link => document.querySelector(link.hash));
-const mobile = matchMedia('(max-width: 900px)');
+const mobile = matchMedia('(max-width: 1000px)');
 
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
